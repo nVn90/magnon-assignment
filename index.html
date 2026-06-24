@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madhesh Speaks</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section id="hero">
+      <header class="d-flex px-5 py-2 mb-3">
+        <div class="col-4 header-left">
+          <div class="logo d-flex align-items-end">
+            <img src="/assets/logo.png" alt="Madhesh Speaks" />
+            <div class="logo-text">
+              <h2 class="p-0 m-0">Madhesh</h2>
+              <p class="p-0 m-0">Speaks</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-8 d-flex flex-column align-items-end header-right">
+          <div class="social-media">
+            <ul class="d-flex">
+              <li>
+                <a target="_blank" href="https://facbook.com"
+                  ><i class="fab fa-facebook-f"></i
+                ></a>
+              </li>
+              <li>
+                <a target="_blank" href="https://x.com/"
+                  ><i class="fab fa-twitter"></i
+                ></a>
+              </li>
+              <li>
+                <a target="_blank" href="https://instagram.com"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+          <div class="basic-nav d-flex w-100 gap-5 justify-content-end">
+            <nav>
+              <ul class="d-flex gap-5">
+                <li><a href="/">Who We Are</a></li>
+                <li><a href="/">Know Madhesh</a></li>
+                <li><a href="/">Contact Us</a></li>
+                <li><a href="/">Login</a></li>
+                <li>
+                  <a href="#" onclick="toggleSearch()">
+                    <span class="search"
+                      ><img src="./assets/search_icon.png" alt="Search" /></span
+                  ></a>
+                  <input
+                      type="text"
+                      id="searchInput"
+                      class="search-input d-none"
+                      placeholder="Search..."
+                  />
+                </li>
+              </ul>
+            </nav>
+            <div class="nav-actions">
+              <button class="donate">
+                Donate <span><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+              <button class="join">
+                Join Us <span><i class="fa-solid fa-arrow-right"></i></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="hero-heading flex-column">
+        <div
+          class="w-75 d-flex flex-column align-items-center justify-content-center"
+        >
+          <h1 class="text-center">TIME TO VOICE UP.</h1>
+          <p class="text-center">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
+            aut soluta autem ex at nisi amet perspiciatis saepe maxime! Tempora,
+            suscipit distinctio. Maxime corporis saepe repudiandae libero
+            voluptatum porro possimus.
+          </p>
+          <div class="hero-actions d-flex justify-content-center mt-5">
+            <button class="write-concern">
+              Write a concern <span><i class="fa-solid fa-arrow-right"></i></span></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section class="container h-70 px-5 py-3 d-flex">
+      <div class="col-6 d-flex justify-content-end align-items-center px-2">
+        <div class="about-box">
+          <h1>We are Madhesh</h1>
+          <p>
+            <strong>
+              It’s time for us to amplify our voice <br />
+              through action & activism.
+            </strong>
+          </p>
+          <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting
+            industry. Lorem Ipsum has been the industry's standard dummy text
+            ever since the 1500s, when an unknown printer took a galley of type
+            and scrambled it to make a type specimen book.
+          </p>
+          <div class="about-action">
+            <a href="/" class="text-danger">Our Issues <span><i class="fa-solid fa-arrow-right"></i></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-6 d-flex justify-content-center align-items-center">
+        <div class="volunteer-box">
+          <h1>20,000</h1>
+          <p>Volunteers</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join Us Section -->
+    <section class="container-fluid h-70 px-5 py-3 join-heading">
+      <div class="container d-flex">
+        <div class="col-6 d-flex justify-content-end align-items-center px-2">
+        <div class="join-box">
+          <h1>
+            Join the fight <br />
+            of our lives.
+          </h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis
+            ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas
+            accumsan lacus vel facilisis.
+          </p>
+        </div>
+      </div>
+      <div class="col-6 d-flex justify-content-center align-items-center">
+        <div class="form-box">
+            <form action="/" class="d-flex flex-column gap-3 w-100">
+              <input
+                  type="text"
+                  placeholder="Enter your name"
+              />
+              <input
+                  type="email"
+                  placeholder="Enter your email address"
+              />
+              <input
+                  type="number"
+                  placeholder="Enter your zip code"
+              />
+              <button
+                type="submit"
+              >
+                Join Us
+              </button>
+            </form>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="container mt-5 pb-5">
+      <div class="d-flex align-items-center flex-column">
+        <div class="d-flex align-items-center flex-column w-50">
+          <h1>Latest News</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum
+            nostrum magni neque doloremque suscipit. Harum, voluptas modi
+            laborum minima earum aperiam nam rem sed, at alias cupiditate
+            asperiores temporibus animi.
+          </p>
+        </div>
+      </div>
+      <div class="news-grid">
+        <div class="news1">
+          <h2>Madhesi has more contribution in nation building than any other by paying various type of tax like income tax, land tax, etc.</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis. </p>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis. </p>
+          <a href="/">Learn More</a>
+        </div>
+        <div class="news2"></div>
+        <div class="news3 d-flex justify-content-center align-items-center flex-column">
+          <div class="title d-flex">
+            <span class="pe-1"><i class="fab fa-facebook-f"></i></span>
+            3 HOURS AGO ON FACEBOOK
+          </div>
+          <p class="px-5 py-4">
+            Thank you Phoenix Mayor Greg Stanton for being a #Mayor4Service! Learn how we’re working with city of Phoenix, AZ USA to build strong communities.
+          </p>
+        </div>
+        <div class="news4 d-flex justify-content-center align-items-center flex-column pt-5">
+          <div class="title">
+            <span>Kathmandu</span>, Nepal
+          </div>
+          <p class="px-5 py-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+        </div>
+        <div class="news5 d-flex justify-content-center align-items-center flex-column pt-5">
+           <div class="title">
+            RESORT
+          </div>
+          <p class="px-5 py-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida.</p>
+        </div>
+        <div class="news6">
+          <p class="news-text">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+    </section>
+  </body>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"
+  ></script>
+  <script src="./script.js"></script>
+</html>
